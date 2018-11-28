@@ -1,6 +1,4 @@
-Welcome to the ASAE wiki!
-
-For those interested in downgrading their games:
+### And here's the easy steps on how to downgrade your game / install a mod manually:
 1. Go to the [Release page](https://github.com/Avunia/stellaris-ASAE/releases)
 2. Click on the version you wish to downgrade to (check [workshop changelog](https://steamcommunity.com/sharedfiles/filedetails/changelog/1386947071) to compare)
 3. download the source
